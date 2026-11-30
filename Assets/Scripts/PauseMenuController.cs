@@ -6,6 +6,7 @@ public class PauseMenuController : MonoBehaviour
 {
     [Header("UI")]
     [SerializeField] private GameObject pauseMenuPanel;
+    [SerializeField] private GameObject gameOverPanel;
 
     [Header("Meta de Interacciones")]
     [Tooltip("GameObject que se mostrará cuando el contador de interacciones llegue a la meta.")]
@@ -19,24 +20,18 @@ public class PauseMenuController : MonoBehaviour
     [SerializeField] private bool manageCursorLock = false;
 
     public bool IsPaused { get; private set; }
+    public bool IsGameOver { get; private set; }
     private bool targetReachedTriggered = false;
 
     private void Awake()
     {
         // Ensure gameplay starts unpaused and the menus start hidden
         IsPaused = false;
+        IsGameOver = false;
         targetReachedTriggered = false;
         Time.timeScale = 1f;
 
-        if (pauseMenuPanel != null)
-        {
-            pauseMenuPanel.SetActive(false);
-        }
-
-        if (fiveInteractionsPanel != null)
-        {
-            fiveInteractionsPanel.SetActive(false);
-        }
+        HideAllPanels();
     }
 
     private void OnEnable()
@@ -49,7 +44,7 @@ public class PauseMenuController : MonoBehaviour
         SceneManager.sceneLoaded -= OnSceneLoaded;
 
         // Safety net if this object is destroyed or disabled while paused
-        if (IsPaused)
+        if (IsPaused || IsGameOver)
         {
             Time.timeScale = 1f;
         }
@@ -59,7 +54,7 @@ public class PauseMenuController : MonoBehaviour
     {
         CheckInteractionGoal();
 
-        if (!targetReachedTriggered && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        if (!targetReachedTriggered && !IsGameOver && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             TogglePause();
         }
@@ -67,7 +62,7 @@ public class PauseMenuController : MonoBehaviour
 
     private void CheckInteractionGoal()
     {
-        if (targetReachedTriggered) return;
+        if (targetReachedTriggered || IsGameOver) return;
 
         if (InteractableObject.TotalInteractions >= targetInteractions)
         {
@@ -82,22 +77,21 @@ public class PauseMenuController : MonoBehaviour
         Time.timeScale = 0f;
 
         PlayVictoryFanfareSound();
+        ShowPanel(fiveInteractionsPanel);
+        UnlockCursorIfManaged();
+    }
 
-        if (pauseMenuPanel != null)
-        {
-            pauseMenuPanel.SetActive(false);
-        }
+    // Hook this up when the player loses, runs out of health/time, etc.
+    public void TriggerGameOver()
+    {
+        if (IsGameOver) return;
 
-        if (fiveInteractionsPanel != null)
-        {
-            fiveInteractionsPanel.SetActive(true);
-        }
+        IsGameOver = true;
+        IsPaused = true;
+        Time.timeScale = 0f;
 
-        if (manageCursorLock)
-        {
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-        }
+        ShowPanel(gameOverPanel);
+        UnlockCursorIfManaged();
     }
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
@@ -105,22 +99,17 @@ public class PauseMenuController : MonoBehaviour
         // Guarantee normal time flow whenever a new scene loads
         Time.timeScale = 1f;
         IsPaused = false;
+        IsGameOver = false;
         targetReachedTriggered = false;
 
-        if (pauseMenuPanel != null)
-        {
-            pauseMenuPanel.SetActive(false);
-        }
-
-        if (fiveInteractionsPanel != null)
-        {
-            fiveInteractionsPanel.SetActive(false);
-        }
+        HideAllPanels();
     }
 
     // Hook this up to a UI Button ("Pause" or "Toggle Pause")
     public void TogglePause()
     {
+        if (IsGameOver) return;
+
         if (IsPaused)
         {
             ResumeGame();
@@ -134,40 +123,24 @@ public class PauseMenuController : MonoBehaviour
     // Hook this up to a dedicated "Pause" UI Button if preferred
     public void PauseGame()
     {
-        if (IsPaused) return;
+        if (IsPaused || IsGameOver) return;
 
         IsPaused = true;
         Time.timeScale = 0f;
 
-        if (pauseMenuPanel != null)
-        {
-            pauseMenuPanel.SetActive(true);
-        }
-
-        if (manageCursorLock)
-        {
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-        }
+        ShowPanel(pauseMenuPanel);
+        UnlockCursorIfManaged();
     }
 
     // Hook this up to your "Resume" UI Button
     public void ResumeGame()
     {
-        if (!IsPaused) return;
+        if (!IsPaused || IsGameOver) return;
 
         IsPaused = false;
         Time.timeScale = 1f;
 
-        if (pauseMenuPanel != null)
-        {
-            pauseMenuPanel.SetActive(false);
-        }
-
-        if (fiveInteractionsPanel != null)
-        {
-            fiveInteractionsPanel.SetActive(false);
-        }
+        HideAllPanels();
 
         if (manageCursorLock)
         {
@@ -181,26 +154,36 @@ public class PauseMenuController : MonoBehaviour
     {
         // Reset timeScale and pause state BEFORE loading the menu scene
         IsPaused = false;
+        IsGameOver = false;
         Time.timeScale = 1f;
         InteractableObject.ResetInteractionCount();
 
-        if (pauseMenuPanel != null)
-        {
-            pauseMenuPanel.SetActive(false);
-        }
-
-        if (fiveInteractionsPanel != null)
-        {
-            fiveInteractionsPanel.SetActive(false);
-        }
-
-        if (manageCursorLock)
-        {
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-        }
+        HideAllPanels();
+        UnlockCursorIfManaged();
 
         SceneManager.LoadScene(mainMenuSceneName);
+    }
+
+    private void ShowPanel(GameObject activePanel)
+    {
+        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(pauseMenuPanel == activePanel);
+        if (fiveInteractionsPanel != null) fiveInteractionsPanel.SetActive(fiveInteractionsPanel == activePanel);
+        if (gameOverPanel != null) gameOverPanel.SetActive(gameOverPanel == activePanel);
+    }
+
+    private void HideAllPanels()
+    {
+        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(false);
+        if (fiveInteractionsPanel != null) fiveInteractionsPanel.SetActive(false);
+        if (gameOverPanel != null) gameOverPanel.SetActive(false);
+    }
+
+    private void UnlockCursorIfManaged()
+    {
+        if (!manageCursorLock) return;
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
     private void PlayVictoryFanfareSound()

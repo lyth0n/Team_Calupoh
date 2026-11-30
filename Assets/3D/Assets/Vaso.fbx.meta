@@ -3,7 +3,12 @@ guid: 6173a1e1ea789f94db25affe15f6aebc
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: initialShadingGroup
+    second: {fileID: 2100000, guid: e871ae46b0eebb947bd1a2578278711b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

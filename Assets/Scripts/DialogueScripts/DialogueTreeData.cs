@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Game.Dialogue
 {
@@ -12,6 +13,9 @@ namespace Game.Dialogue
 
         [Tooltip("Index of the DialogueNode in the tree to jump to when this option is clicked (-1 ends the cutscene).")]
         public int targetNodeIndex;
+
+        [Tooltip("Optional action triggered when this option is selected. Drag a GameObject and choose a function.")]
+        public UnityEvent onSelected;
     }
 
     [Serializable]

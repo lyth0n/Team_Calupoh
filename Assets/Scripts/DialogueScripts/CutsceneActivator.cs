@@ -143,24 +143,25 @@ namespace Game.Dialogue
         public void SelectOption1()
         {
             if (!_isPlaying || !IsValidNodeIndex(_currentNodeIndex)) return;
-            int targetIndex = dialogueTree[_currentNodeIndex].option1.targetNodeIndex;
-            HandleChoiceSelection(targetIndex);
+            DialogueChoice selectedChoice = dialogueTree[_currentNodeIndex].option1;
+            HandleChoiceSelection(selectedChoice);
         }
 
         public void SelectOption2()
         {
             if (!_isPlaying || !IsValidNodeIndex(_currentNodeIndex)) return;
-            int targetIndex = dialogueTree[_currentNodeIndex].option2.targetNodeIndex;
-            HandleChoiceSelection(targetIndex);
+            DialogueChoice selectedChoice = dialogueTree[_currentNodeIndex].option2;
+            HandleChoiceSelection(selectedChoice);
         }
 
-        private void HandleChoiceSelection(int targetNodeIndex)
+        private void HandleChoiceSelection(DialogueChoice selectedChoice)
         {
             SetChoiceButtonsActive(false);
+            selectedChoice.onSelected?.Invoke();
 
-            if (IsValidNodeIndex(targetNodeIndex))
+            if (IsValidNodeIndex(selectedChoice.targetNodeIndex))
             {
-                EnterNode(targetNodeIndex);
+                EnterNode(selectedChoice.targetNodeIndex);
             }
             else
             {
