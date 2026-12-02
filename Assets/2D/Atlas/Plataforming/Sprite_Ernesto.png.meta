@@ -1,0 +1,350 @@
+fileFormatVersion: 2
+guid: aa26582746b21bf4fb539acafec32d71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8419496189219132133
+    second: Sprite_Ernesto_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ernesto_Salto
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 682
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12388634}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1da6d503d0f72b80800000000000000
+      internalID: -8419496189219132133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Interact
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 221
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.555562, y: 0.123886265}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4cb2cdce86f3a438cdacdbf1ee8b5a
+      internalID: -761587483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 682
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.5092603, y: 0.0498967}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f06a6b26e5d3b40bcc477f299ac52a
+      internalID: -155154361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 250
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.5092603, y: 0.0498967}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82b6a082b114744d85425a690969293
+      internalID: -2022921364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Run_0
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 682
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.5092603, y: 0.0498967}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14cc403e1c8354649a45e051ed5662d2
+      internalID: 312172015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Run_1
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 682
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.5463015, y: 0.09922308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a6295a54edb984387901253da497aa
+      internalID: 1393271823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Run_2
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 682
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.49999908, y: 0.08689137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af307eb44b3fc4b4ebe423402f147496
+      internalID: -2126678590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Run_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 250
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.5463008, y: 0.056062326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e27991e0662b84c8e3775761f8b7bf
+      internalID: 2028334667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Run_4
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 245
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.48147848, y: 0.056062326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f9391be843cb347a909b2f94dea18a
+      internalID: 1422315458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ernesto_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 245
+        width: 265
+        height: 398
+      alignment: 9
+      pivot: {x: 0.4629579, y: 0.08072551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857c109a3899f5344a2270fee7233047
+      internalID: 734491425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f317246a434059a40a198719b70bb012
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ernesto_Idle_0: -155154361
+      Ernesto_Idle_1: -2022921364
+      Ernesto_Interact: -761587483
+      Ernesto_Run_0: 312172015
+      Ernesto_Run_1: 1393271823
+      Ernesto_Run_2: -2126678590
+      Ernesto_Run_3: 2028334667
+      Ernesto_Run_4: 1422315458
+      Ernesto_Run_5: 734491425
+      Ernesto_Salto: -8419496189219132133
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
