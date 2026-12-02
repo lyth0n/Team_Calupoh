@@ -673,7 +673,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -0, y: 56.873886}
+  m_AnchoredPosition: {x: -0, y: 43}
   m_SizeDelta: {x: 297.2396, y: 72.1261}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &447215019
@@ -1027,6 +1027,81 @@ RectTransform:
   m_AnchoredPosition: {x: 3, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &583767615
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 583767616}
+  - component: {fileID: 583767617}
+  - component: {fileID: 583767618}
+  m_Layer: 5
+  m_Name: CharacterSprite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &583767616
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 583767615}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1535174112}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -73, y: 31}
+  m_SizeDelta: {x: 451.3264, y: 398.1823}
+  m_Pivot: {x: 1, y: 0.5}
+--- !u!222 &583767617
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 583767615}
+  m_CullTransparentMesh: 1
+--- !u!114 &583767618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 583767615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.9529412, g: 0.8467859, b: 0.62352943, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -6793546094431307122, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &660669819
 GameObject:
   m_ObjectHideFlags: 0
@@ -2387,8 +2462,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -162, y: -58}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -139.5069, y: -53.355988}
+  m_SizeDelta: {x: 204.9862, y: 39.288}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &986879639
 MonoBehaviour:
@@ -2826,6 +2901,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1535174112}
   - {fileID: 660669820}
   - {fileID: 879734359}
   m_Father: {fileID: 555389099}
@@ -2867,7 +2943,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 555389098}
   speakerNameText: {fileID: 733107066}
   dialogueBodyText: {fileID: 447215019}
-  leftPortraitImage: {fileID: 0}
+  leftPortraitImage: {fileID: 583767618}
   rightPortraitImage: {fileID: 1742088139}
   screenIllustrationImage: {fileID: 1251754321}
   voiceAudioSource: {fileID: 918463962}
@@ -3032,35 +3108,138 @@ MonoBehaviour:
       activeSpeaker: 2
       screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
       voiceClip: {fileID: 8300000, guid: 7a8a984e677e5f044a850a26bbafa1dd, type: 3}
-    - speakerName: Sebas
-      text: "\xA1Ese es mi bro!"
-      leftPortrait: {fileID: 0}
-      rightPortrait: {fileID: -282065719, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+    - speakerName: Citlali
+      text: Hola chicos.
+      leftPortrait: {fileID: -1155638792, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      rightPortrait: {fileID: 2114477012, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
       activeSpeaker: 2
       screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 8362db36c24c03647adeddbcfbc20281, type: 3}
+    - speakerName: Sebas
+      text: (Vaya casualidad hombre)
+      leftPortrait: {fileID: -1155638792, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      rightPortrait: {fileID: 2114477012, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 1
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
       voiceClip: {fileID: 8300000, guid: 7a8a984e677e5f044a850a26bbafa1dd, type: 3}
-    hasChoices: 0
+    - speakerName: Ernesto
+      text: U-uh CiTLali, H-hola!
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 0}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Citlali
+      text: "\xBFY que est\xE1n haciendo chicos?"
+      leftPortrait: {fileID: -1155638792, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      rightPortrait: {fileID: 415989066, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 2
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 993ae76e957b576429fc5ac966b1073d, type: 3}
+    - speakerName: Sebas
+      text: ...
+      leftPortrait: {fileID: -1155638792, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      rightPortrait: {fileID: 415989066, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 1
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Sebas
+      text: "Teniendo platica de hombres, \xBFverdad Ernesto?"
+      leftPortrait: {fileID: -282065719, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      rightPortrait: {fileID: 415989066, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 1
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 7a8a984e677e5f044a850a26bbafa1dd, type: 3}
+    - speakerName: Ernesto
+      text: "Eh, s-s\xED"
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 0}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Citlali
+      text: Bien... Cosas de chicos...
+      leftPortrait: {fileID: -1155638792, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      rightPortrait: {fileID: 415989066, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 2
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: a6fc622bb4214b84c9e139587589f7e5, type: 3}
+    - speakerName: Sebas
+      text: "Bueno, \xA1yo ya me voy de aqui! \xA1ahi se veeen! Ernesto buena suerte
+        con tu trabajo -wink-"
+      leftPortrait: {fileID: -282065719, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      rightPortrait: {fileID: 415989066, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 1
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 8cd7aab2116169f408928bb9ce69d842, type: 3}
+    - speakerName: Ernesto
+      text: "\xA1SEBAS!... (Ya se fue... Maldici\xF3n. Ahora me me tocar\xE1 invitarla
+        a salir... \xA1bueno... DEBO DE HACERLO!!!"
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 415989066, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Ernesto
+      text: o-oye citlali...
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 2114477012, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Citlali
+      text: "\xBFYa eres hombre libre Ernesto?"
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 1581140591, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 2
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 993ae76e957b576429fc5ac966b1073d, type: 3}
+    hasChoices: 1
     option1:
-      buttonLabel: Hey...
-      targetNodeIndex: 2
+      buttonLabel: "Eh...a\xFAn no"
+      targetNodeIndex: 3
+      onSelected:
+        m_PersistentCalls:
+          m_Calls: []
+    option2:
+      buttonLabel: "S-s\xED..."
+      targetNodeIndex: 4
+      onSelected:
+        m_PersistentCalls:
+          m_Calls: []
+  - nodeName: Option3Branch
+    lines:
+    - speakerName: Ernesto
+      text: "Eh... a\xFAn no, todavia tengo algunos pendientes."
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 1581140591, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Citlali
+      text: "Que pena... \xE1nimo con el trabajo, nos vemos luego"
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 2114477012, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 2
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 993ae76e957b576429fc5ac966b1073d, type: 3}
+    - speakerName: Ernesto
+      text: Mmm... gracias (tonto trabajo del hermano de la suegra)
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 0}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    hasChoices: 1
+    option1:
+      buttonLabel: ... odio el trabajo
+      targetNodeIndex: 4
       onSelected:
         m_PersistentCalls:
           m_Calls:
           - m_Target: {fileID: 1239893707}
             m_TargetAssemblyTypeName: PauseMenuController, Assembly-CSharp
             m_MethodName: TriggerGameOver
-            m_Mode: 1
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-          - m_Target: {fileID: 918463961}
-            m_TargetAssemblyTypeName: SFXManager, Assembly-CSharp
-            m_MethodName: PlaySighSound
             m_Mode: 1
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -3071,8 +3250,8 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
     option2:
-      buttonLabel: ...
-      targetNodeIndex: 2
+      buttonLabel: "... (\xBFporque decidiste mentir?)"
+      targetNodeIndex: 4
       onSelected:
         m_PersistentCalls:
           m_Calls:
@@ -3088,18 +3267,51 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
-          - m_Target: {fileID: 918463961}
-            m_TargetAssemblyTypeName: SFXManager, Assembly-CSharp
-            m_MethodName: PlaySighSound
-            m_Mode: 1
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
+  - nodeName: Option4Branch
+    lines:
+    - speakerName: Ernesto
+      text: "S-S\xED... ya termin\xE9 algunos pendientes."
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 1581140591, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Citlali
+      text: "\xA1Muy bien!... \xBFNo te gustar\xEDa ir por un caf\xE9 y almolzar
+        juntos?"
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 1581140591, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 2
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 8362db36c24c03647adeddbcfbc20281, type: 3}
+    - speakerName: Ernesto
+      text: C-claro, vamos.
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 415989066, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 0
+      screenImage: {fileID: 5922961200559609190, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 0}
+    - speakerName: Citlali
+      text: "\xA1Que bien! Huele muy rico, mueroo por caf\xE9, me desvel\xE9 por
+        trabajo y necesito mi dosis diaria..."
+      leftPortrait: {fileID: 0}
+      rightPortrait: {fileID: 1581140591, guid: 4b2b7cb4818f6464c8668d45178efd46, type: 3}
+      activeSpeaker: 2
+      screenImage: {fileID: -625043051, guid: 43074a43200c7cf4c8c4ea6bed04c63f, type: 3}
+      voiceClip: {fileID: 8300000, guid: 993ae76e957b576429fc5ac966b1073d, type: 3}
+    hasChoices: 0
+    option1:
+      buttonLabel: "Eh...a\xFAn no"
+      targetNodeIndex: 4
+      onSelected:
+        m_PersistentCalls:
+          m_Calls: []
+    option2:
+      buttonLabel: "S-s\xED..."
+      targetNodeIndex: 5
+      onSelected:
+        m_PersistentCalls:
+          m_Calls: []
   onCutsceneStarted:
     m_PersistentCalls:
       m_Calls: []
@@ -3170,8 +3382,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 167, y: -58}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 146.0581, y: -53.355995}
+  m_SizeDelta: {x: 201.8838, y: 39.288}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1191787335
 MonoBehaviour:
@@ -4107,6 +4319,42 @@ RectTransform:
   m_Children:
   - {fileID: 441362956}
   m_Father: {fileID: 1566421994}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1535174111
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1535174112}
+  m_Layer: 5
+  m_Name: ConversingCharacter (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1535174112
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535174111}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 583767616}
+  m_Father: {fileID: 1176935878}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
